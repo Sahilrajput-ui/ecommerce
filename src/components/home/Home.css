@@ -1,0 +1,15 @@
+.home-banner {
+  width: 100%;
+  height: 480px;         /* Perfect height for banner */
+  overflow: hidden;       /* Hide cropped sides */
+  margin-top: 10px;       /* Optional spacing */
+  border-radius: 10px;    /* Optional rounded corners */
+}
+
+.banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       /* Makes it look like a professional banner */
+  object-position: center; /* Centers the main part of the image */
+  display: block;          /* Removes small spacing below image */
+}

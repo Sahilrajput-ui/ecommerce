@@ -1,0 +1,75 @@
+.cart-container {
+  width: 90%;
+  margin: auto;
+  padding: 20px 0;
+}
+
+.cart-title {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.empty-msg {
+  font-size: 18px;
+  color: gray;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* ⭐ Cart list — row layout */
+.cart-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* ⭐ Each cart item row box */
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* Product image */
+.cart-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Product details */
+.cart-details {
+  flex: 1;
+}
+
+.cart-details h3 {
+  margin: 5px 0;
+}
+
+.cart-details p {
+  margin: 4px 0;
+  font-size: 16px;
+}
+
+/* Remove button */
+.remove-btn {
+  padding: 6px 12px;
+  background: red;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.remove-btn:hover {
+  background: darkred;
+}
+.color{
+  color:darkgreen;
+}
