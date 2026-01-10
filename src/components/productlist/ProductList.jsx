@@ -69,13 +69,14 @@ const ProductList = () => {
   };
   return (
     <div className="product-container">
+      
       {loading ? (
         <div className="loader-container">
           <div className="loader-spinner"></div>
           <p>Loading products...</p>
         </div>
       ) : (
-        <div className="div">
+        <>
           <h2 className="product-title"> Latest Products</h2>
           <div className="search-box">
             <input
@@ -122,7 +123,7 @@ const ProductList = () => {
               </div>
             ))}
           </div>
-        </div>
+        </>
       )}
     </div>
   );

@@ -24,7 +24,7 @@ function App() {
 
 
   return (
-    <div>
+    <>
      
       <Routes>
         
@@ -40,7 +40,7 @@ function App() {
        <ToastContainer position="top-center" autoClose={1500} />
      
       
-    </div>
+    </>
   );
 }
 export default App;
